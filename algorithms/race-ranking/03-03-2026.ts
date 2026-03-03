@@ -15,6 +15,9 @@ interface Runner {
   checkpointsMissed: number;
 }
 
+// Time: O(n log n) — sorting is always at least O(n log n) comparisons, regardless of the comparator.
+// Space: O(log n) — JS's built-in sort (Tim Sort) uses O(log n) stack space for recursion.
+
 const rankRunners = (runners: Runner[]): Runner[] => {
   runners.sort((a, b) => {
     return (a.finishTime + a.penalties) - (b.finishTime + b.penalties) || a.checkpointsMissed - b.checkpointsMissed || (a.id < b.id ? -1 : a.id > b.id ? +1 : 0)
