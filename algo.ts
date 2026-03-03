@@ -23,6 +23,10 @@ const ALGORITHMS = [
   "topological-sort",
   "dijkstra",
   "trie",
+  "race-ranking",
+  "traffic-spike",
+  "peak-concurrency",
+  "k-nearest",
 ];
 
 function todayDate(): string {
