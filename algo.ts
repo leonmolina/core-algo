@@ -27,6 +27,7 @@ const ALGORITHMS = [
   "traffic-spike",
   "peak-concurrency",
   "k-nearest",
+  "webhook-dispatcher",
 ];
 
 function todayDate(): string {
